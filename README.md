@@ -115,10 +115,6 @@ Contact: Rajesh, Mumbai. Grade: IS 2062.
 }
 ```
 
-## 📝 Resume Line
-
-> _"Built a Python pipeline using LLM APIs to transform unstructured supplier text into structured JSON and store it in MongoDB Atlas, simulating real-world B2B data cleaning workflows."_
-
 ## 📜 License
 
 MIT License
